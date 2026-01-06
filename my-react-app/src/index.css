@@ -1,0 +1,233 @@
+body{
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*------------ Header Page -----------------*/
+.header-page {
+  background-color: #0b3c5d; /* school-style blue */
+  padding: 20px 40px;
+  color: white;
+}
+
+.header-page h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Navigation */
+.header-page nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 20px 0 10px; /* top 20px, bottom 10px */
+  padding: 0;
+}
+
+.header-page nav ul li {
+  position: relative; /* needed for underline */
+}
+
+.header-page nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding-bottom: 5px; /* space for underline */
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+
+/* Underline hover effect */
+.header-page nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px; /* line thickness */
+  width: 0%;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.header-page nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Divider */
+.header-page hr {
+  margin-top: 15px;
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+
+/*------------ This style is for Card page -----------------*/
+.main-container{
+  display: flex;
+  justify-content: center;
+}
+
+
+
+.card{
+  border: 1px solid rgb(216, 206, 206);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+  width: 400px;
+  height: 250px;
+  display: inline-block;
+  text-align: center;
+  padding: 20px;
+  margin: 15px;
+  margin-top: 20px;
+
+
+
+  transition:
+        transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        border-color 0.35s ease;
+}
+.card .card-image{
+    margin-top: 0;
+    max-width: 40%;
+    border-radius: 60%;
+}
+
+.card p{
+  margin-bottom: 20px;
+}
+.card:hover {
+    border-color: rgb(59, 145, 243);
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+/*----------------Footer-----------------*/
+.footer {
+  background-color: #0b3c5d; /* same blue as header */
+  color: white;
+  padding: 15px 20px;
+  margin-top: 40px;
+  height: 100px;
+}
+
+/* Footer text */
+.footer p {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+.footer hr {
+  width: 215px;
+  opacity: 30%;
+}
+
+
+
+/*--------------- Buttom ----------------*/
+.button-container{
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.button-form{
+  background-color: #0b3c5d;
+  color: white;
+  width: 180px;
+  height: 70px;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  font-size: 20px;
+}
+.button-form:hover{
+   transform: scale(1.05);
+  background-color: white;
+  border: 1px solid black;
+  color: #0b3c5d;
+  font-weight: bold;
+}
+
+
+/*-------------------Modal for Button ---------------*/
+.my-modal{
+  position: fixed;
+  background: #000;
+  opacity: 30%;
+}
+
+
+
+/*-------------------- Props  Css ---------------*/
+
+.students{
+  font-weight: bold;
+  color: rgb(6, 58, 126);
+  font-size: 2em;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  padding: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+
+
+/*----------------------- CSS for Count Number------------------------*/
+.counter{
+margin-top: 30px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+
+
+}
+
+.counter p {
+  font-size: 6em;
+  text-align: center;
+  color: #ffffff;
+  width: 150px;
+  height: 150px;
+  background-color: rgb(11, 41, 76);
+  border-radius: 50%;
+  margin-bottom: 20px;
+  margin-left: 45px;
+}
+
+
+.button{
+  gap: 30px;
+  align-items: center;
+  text-align: center;
+  margin-top: 10px;
+}
+.but{
+  margin: 0px 5px ;
+  height: 35px;
+  padding: 10px;
+  font-weight: bold;
+  color: #0b3c5d;
+}
